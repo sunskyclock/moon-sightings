@@ -1,0 +1,23 @@
+name: Check the data
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every file, and that no confirmed date was changed
+        run: |
+          if git rev-parse HEAD~1 >/dev/null 2>&1; then
+            python3 tools/validate.py --against HEAD~1
+          else
+            python3 tools/validate.py
+          fi

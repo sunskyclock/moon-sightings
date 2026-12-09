@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "about": "Who decides when each Islamic month starts. One entry per announcing body (not per country): one country can have several. 'suggest' lists the places whose users are offered this committee first (ISO 3166 country codes, and ISO 3166-2 region codes where a country is split). 'method' is 'sighting' (decided on the evening of the 29th) or 'calculation' (known in advance). 'announces' says which months the body was seen announcing in 2026. 'tz' and 'site' (lat, lon) say where and when its 29th evening falls.",
+  "aliases": {
+    "follow-saudi": "sa-supreme-court",
+    "follow-turkey": "tr-diyanet",
+    "global-calculation": "eu-ecfr"
+  },
+  "committees": {
+    "in-all-india": {
+      "name": "Imarat-e-Shariah Hind, Shahi Imam of Jama Masjid (Delhi) and Markazi Chand Committee (Lucknow)",
+      "covers": "North and central India; the default for India",
+      "suggest": { "countries": ["IN", "NP"] },
+      "method": "sighting",
+      "rule": "Local naked-eye sighting; accepts credible reports from any Indian city.",
+      "announces": "major_months",
+      "tz": "Asia/Kolkata", "site": [28.65, 77.23],
+      "sources": ["https://www.deccanherald.com/", "https://www.latestly.com/", "https://www.siasat.com/"]
+    },
+    "in-hyderabad": {
+      "name": "Markazi Ruet-e-Hilal Committee (Sadar Majlis-e-Ulama-e-Deccan), Hyderabad",
+      "covers": "Telangana and Andhra Pradesh",
+      "suggest": { "regions": ["IN-TG", "IN-AP"] },
+      "method": "sighting",
+      "rule": "Local sighting.",
+      "announces": "major_months",
+      "tz": "Asia/Kolkata", "site": [17.36, 78.47],
+      "sources": ["https://www.siasat.com/", "https://telanganatoday.com/tag/markazi-ruet-e-hilal-committee"]
+    },
+    "in-kerala": {
+      "name": "Kerala Qazis (Panakkad Thangal / Samastha and Kanthapuram)",
+      "covers": "Kerala and coastal Karnataka",
+      "suggest": { "regions": ["IN-KL", "IN-LD"] },
+      "method": "sighting",
+      "rule": "Local sighting on the Malabar coast (Kappad, Ponnani, Chettippadi); often a day ahead of the rest of India.",
+      "announces": "major_months",
+      "tz": "Asia/Kolkata", "site": [11.38, 75.72],
+      "sources": ["https://www.onmanorama.com/", "https://keralakaumudi.com/en/"]
+    },
+    "in-tamilnadu": {
+      "name": "Chief Kazi of Tamil Nadu",
+      "covers": "Tamil Nadu and Puducherry",
+      "suggest": { "regions": ["IN-TN", "IN-PY"] },
+      "method": "sighting",
+      "rule": "Local sighting; official communique to the state government.",
+      "announces": "major_months",
+      "tz": "Asia/Kolkata", "site": [13.08, 80.27],
+      "sources": ["https://www.dtnext.in/", "https://newstodaynet.com/"]
+    },
+    "in-kashmir": {
+      "name": "Kashmir ulama (Grand Mufti and local committees)",
+      "covers": "Jammu and Kashmir, Ladakh",
+      "suggest": { "regions": ["IN-JK", "IN-LA"] },
+      "method": "sighting",
+      "rule": "Local sighting; sometimes a day ahead of the rest of India.",
+      "announces": "major_months",
+      "tz": "Asia/Kolkata", "site": [34.08, 74.80],
+      "sources": ["https://www.greaterkashmir.com/", "https://kashmirobserver.net/"]
+    },
+    "pk-central": {
+      "name": "Central Ruet-e-Hilal Committee (Ministry of Religious Affairs)",
+      "covers": "Pakistan (the only lawful announcer under the Ruet-e-Hilal Act 2023)",
+      "suggest": { "countries": ["PK"] },
+      "method": "sighting",
+      "rule": "Naked-eye testimony collected by zonal committees, with SUPARCO and Met Office input.",
+      "announces": "every_month",
+      "tz": "Asia/Karachi", "site": [33.69, 73.05],
+      "sources": ["https://mora.gov.pk/", "https://www.dawn.com/", "https://tribune.com.pk/", "https://www.geo.tv/"]
+    },
+    "bd-national": {
+      "name": "National Moon Sighting Committee (Islamic Foundation, Dhaka)",
+      "covers": "Bangladesh",
+      "suggest": { "countries": ["BD"] },
+      "method": "sighting",
+      "rule": "Local sighting reported by district offices.",
+      "announces": "every_month",
+      "tz": "Asia/Dhaka", "site": [23.73, 90.41],
+      "sources": ["https://bdnews24.com/", "https://www.dhakatribune.com/", "https://www.bssnews.net/"]
+    },
+    "lk-national": {
+      "name": "ACJU Hilal Division, Colombo Grand Mosque and the Department of Muslim Religious and Cultural Affairs",
+      "covers": "Sri Lanka",
+      "suggest": { "countries": ["LK"] },
+      "method": "sighting",
+      "rule": "Local sighting, filtered by astronomical possibility.",
+      "announces": "major_months",
+      "tz": "Asia/Colombo", "site": [6.93, 79.85],
+      "sources": ["https://acju.lk/", "https://www.adaderana.lk/", "https://newsfirst.lk/"]
+    },
+    "sa-supreme-court": {
+      "name": "Saudi Supreme Court (Umm al-Qura calendar in other months)",
+      "covers": "Saudi Arabia; the choice 'Follow Saudi Arabia' for Gulf states, Sudan, Yemen and many communities abroad",
+      "suggest": { "countries": ["SA", "QA", "KW", "BH", "YE", "SD", "PS", "JO"] },
+      "method": "sighting",
+      "rule": "Naked-eye or binocular testimony accepted by the court for Ramadan, Shawwal and Dhul-Hijjah; other months follow the Umm al-Qura calendar.",
+      "announces": "major_months",
+      "tz": "Asia/Riyadh", "site": [24.71, 46.68],
+      "sources": ["https://www.spa.gov.sa/", "https://www.okaz.com.sa/", "https://gulfnews.com/"]
+    },
+    "ae-fatwa-council": {
+      "name": "UAE Council for Fatwa, moon-sighting committee",
+      "covers": "United Arab Emirates",
+      "suggest": { "countries": ["AE"] },
+      "method": "sighting",
+      "rule": "Observatories, telescopes and public reports.",
+      "announces": "every_month",
+      "tz": "Asia/Dubai", "site": [24.45, 54.38],
+      "sources": ["https://www.wam.ae/", "https://www.khaleejtimes.com/"]
+    },
+    "om-main-committee": {
+      "name": "Main Committee for Moon Sighting, Oman",
+      "covers": "Oman",
+      "suggest": { "countries": ["OM"] },
+      "method": "sighting",
+      "rule": "Local sighting; its 29th can fall a day after Saudi Arabia's.",
+      "announces": "major_months",
+      "tz": "Asia/Muscat", "site": [23.59, 58.41],
+      "sources": ["https://omannews.gov.om/", "https://gulfnews.com/"]
+    },
+    "eg-dar-al-ifta": {
+      "name": "Dar al-Ifta of Egypt (with NRIAG)",
+      "covers": "Egypt",
+      "suggest": { "countries": ["EG"] },
+      "method": "sighting",
+      "rule": "Sighting committees guided by calculation (moon born before sunset and setting at least 5 minutes after it).",
+      "announces": "major_months",
+      "tz": "Africa/Cairo", "site": [30.04, 31.24],
+      "sources": ["https://www.dar-alifta.org/", "https://egyptianstreets.com/"]
+    },
+    "ma-habous": {
+      "name": "Ministry of Habous and Islamic Affairs, Morocco",
+      "covers": "Morocco; Moroccan communities abroad",
+      "suggest": { "countries": ["MA"] },
+      "method": "sighting",
+      "rule": "Kingdom-wide sighting.",
+      "announces": "every_month",
+      "tz": "Africa/Casablanca", "site": [34.02, -6.84],
+      "sources": ["https://www.habous.gov.ma/", "https://snrtnews.com/", "https://fr.hespress.com/"]
+    },
+    "tr-diyanet": {
+      "name": "Diyanet (Presidency of Religious Affairs), Turkey",
+      "covers": "Turkey, the Balkans and Turkish mosques abroad; the choice 'Follow Turkey'",
+      "suggest": { "countries": ["TR", "AZ", "BA", "XK", "MK", "AL"] },
+      "method": "calculation",
+      "rule": "2016 Istanbul unified Hijri calendar: a month starts the next day if, before 00:00 UTC, the moon anywhere on Earth is at least 5 degrees high with at least 8 degrees elongation at sunset.",
+      "announces": "computed",
+      "tz": "Europe/Istanbul", "site": [39.93, 32.86],
+      "sources": ["https://www.diyanet.gov.tr/", "https://api.aladhan.com/v1/islamicCalendar/methods"]
+    },
+    "ir-leader-office": {
+      "name": "Istihlal headquarters of the Office of the Supreme Leader, Iran",
+      "covers": "Iran; Shia who follow the Leader",
+      "suggest": { "countries": ["IR"] },
+      "method": "sighting",
+      "rule": "Sighting; optical aids reportedly accepted.",
+      "announces": "major_months",
+      "tz": "Asia/Tehran", "site": [35.69, 51.39],
+      "sources": ["https://www.leader.ir/", "https://www.irna.ir/"]
+    },
+    "iq-sistani": {
+      "name": "Office of Grand Ayatollah Sistani, Najaf",
+      "covers": "Shia in Iraq and Sistani's followers worldwide",
+      "suggest": { "countries": ["IQ"] },
+      "method": "sighting",
+      "rule": "Naked-eye sighting.",
+      "announces": "major_months",
+      "tz": "Asia/Baghdad", "site": [32.03, 44.33],
+      "sources": ["https://www.sistani.org/", "https://alkafeel.net/"]
+    },
+    "id-kemenag": {
+      "name": "Ministry of Religious Affairs, Indonesia (sidang isbat)",
+      "covers": "Indonesia (government)",
+      "suggest": { "countries": ["ID"] },
+      "method": "sighting",
+      "rule": "Sighting at about 90 points, with the Neo-MABIMS criteria (3 degrees altitude, 6.4 degrees elongation).",
+      "announces": "major_months",
+      "tz": "Asia/Jakarta", "site": [-6.20, 106.85],
+      "sources": ["https://kemenag.go.id/", "https://www.antaranews.com/"]
+    },
+    "id-muhammadiyah": {
+      "name": "Muhammadiyah (Global Single Hijri Calendar, KHGT)",
+      "covers": "Muhammadiyah members, Indonesia",
+      "suggest": { "countries": ["ID"] },
+      "method": "calculation",
+      "rule": "Global calendar published a year ahead (same 5 degrees / 8 degrees global rule as Istanbul 2016).",
+      "announces": "computed",
+      "tz": "Asia/Jakarta", "site": [-7.80, 110.36],
+      "sources": ["https://muhammadiyah.or.id/", "https://khgt.muhammadiyah.or.id/"]
+    },
+    "my-rulers-seal": {
+      "name": "Keeper of the Rulers' Seal, Malaysia (JAKIM calendar)",
+      "covers": "Malaysia; Brunei until it has its own entry",
+      "suggest": { "countries": ["MY", "BN"] },
+      "method": "sighting",
+      "rule": "Sighting at 29 sites plus MABIMS criteria; JAKIM's calendar for other months.",
+      "announces": "major_months",
+      "tz": "Asia/Kuala_Lumpur", "site": [3.14, 101.69],
+      "sources": ["https://berita.rtm.gov.my/", "https://www.bernama.com/", "https://www.islam.gov.my/"]
+    },
+    "sg-muis": {
+      "name": "Mufti of Singapore (MUIS)",
+      "covers": "Singapore",
+      "suggest": { "countries": ["SG"] },
+      "method": "calculation",
+      "rule": "Calculation (imkan al-rukyah, MABIMS criteria at Singapore).",
+      "announces": "computed",
+      "tz": "Asia/Singapore", "site": [1.29, 103.85],
+      "sources": ["https://www.muis.gov.sg/resources/media-releases/"]
+    },
+    "ng-sultan": {
+      "name": "Sultan of Sokoto (NSCIA, National Moon Sighting Committee)",
+      "covers": "Nigeria",
+      "suggest": { "countries": ["NG", "NE"] },
+      "method": "sighting",
+      "rule": "Local sighting.",
+      "announces": "major_months",
+      "tz": "Africa/Lagos", "site": [13.06, 5.24],
+      "sources": ["https://www.channelstv.com/", "https://www.thisdaylive.com/", "https://www.premiumtimesng.com/"]
+    },
+    "za-mjc-jamiatul": {
+      "name": "Muslim Judicial Council and Jamiatul Ulama South Africa (UUCSA)",
+      "covers": "South Africa",
+      "suggest": { "countries": ["ZA"] },
+      "method": "sighting",
+      "rule": "Local sighting, checked by a hakim.",
+      "announces": "major_months",
+      "tz": "Africa/Johannesburg", "site": [-33.92, 18.42],
+      "sources": ["https://mjc.org.za/", "https://www.jamiat.org.za/", "https://www.news24.com/"]
+    },
+    "uk-icouk": {
+      "name": "ICOUK (moonsighting.org.uk)",
+      "covers": "UK mosques that follow local sighting",
+      "suggest": { "countries": ["GB"] },
+      "method": "sighting",
+      "rule": "Local sighting; binoculars and telescopes allowed.",
+      "announces": "every_month",
+      "tz": "Europe/London", "site": [51.51, -0.13],
+      "sources": ["https://moonsighting.org.uk/"]
+    },
+    "eu-ecfr": {
+      "name": "European Council for Fatwa and Research",
+      "covers": "Ireland, Germany and many mosques in continental Europe; the choice 'Global calculation'",
+      "suggest": { "countries": ["IE", "DE", "AT", "CH", "NL", "BE", "FR", "IT", "ES", "SE", "NO", "DK", "FI"] },
+      "method": "calculation",
+      "rule": "A month starts the next day if the moon anywhere on Earth is at least 5 degrees high with at least 8 degrees elongation at sunset; announced weeks ahead.",
+      "announces": "computed",
+      "tz": "Europe/Dublin", "site": [53.35, -6.26],
+      "sources": ["https://www.e-cfr.org/"]
+    },
+    "na-fcna-isna": {
+      "name": "Fiqh Council of North America / ISNA (and MAC in Canada)",
+      "covers": "USA and Canada (default)",
+      "suggest": { "countries": ["US", "CA"] },
+      "method": "calculation",
+      "rule": "A month starts the next day if the moon anywhere on Earth is at least 5 degrees high with at least 8 degrees elongation at sunset.",
+      "announces": "computed",
+      "tz": "America/New_York", "site": [38.9, -77.04],
+      "sources": ["https://fiqhcouncil.org/", "https://isna.net/"]
+    },
+    "na-chc": {
+      "name": "Central Hilal Committee of North America",
+      "covers": "USA and Canada mosques that follow local sighting",
+      "suggest": { "countries": ["US", "CA"] },
+      "method": "sighting",
+      "rule": "Naked-eye sighting from sub-committees across North America.",
+      "announces": "every_month",
+      "tz": "America/Chicago", "site": [41.88, -87.63],
+      "sources": ["https://hilalcommittee.org/news/", "https://x.com/CentralHilalCmt"]
+    },
+    "au-anic": {
+      "name": "Australian National Imams Council (Grand Mufti, Australian Fatwa Council)",
+      "covers": "Australia",
+      "suggest": { "countries": ["AU"] },
+      "method": "calculation",
+      "rule": "A month starts the next day if the new moon is born before sunset in Australia.",
+      "announces": "computed",
+      "tz": "Australia/Sydney", "site": [-33.87, 151.21],
+      "sources": ["https://anic.org.au/"]
+    },
+    "nz-fianz": {
+      "name": "Federation of Islamic Associations of New Zealand (FIANZ)",
+      "covers": "New Zealand; Fiji until it has its own entry",
+      "suggest": { "countries": ["NZ", "FJ"] },
+      "method": "sighting",
+      "rule": "Local sighting; often a day after most of the world.",
+      "announces": "major_months",
+      "tz": "Pacific/Auckland", "site": [-36.85, 174.76],
+      "sources": ["https://www.fianz.com/", "https://www.rnz.co.nz/"]
+    },
+    "af-supreme-court": {
+      "name": "Supreme Court of Afghanistan",
+      "covers": "Afghanistan",
+      "suggest": { "countries": ["AF"] },
+      "method": "sighting",
+      "rule": "Testimony from the provinces; often a day early.",
+      "announces": "major_months",
+      "tz": "Asia/Kabul", "site": [34.53, 69.17],
+      "sources": ["https://amu.tv/", "https://www.tolonews.com/"]
+    }
+  }
+}
