@@ -1,6 +1,6 @@
 # How the data is updated
 
-A scheduled Claude task runs every 3 hours, and every 30 minutes on the evenings when South Asian and Gulf committees decide (18:30–23:30 in India). Each run follows these steps. A person may follow them too.
+A scheduled Claude task runs every 3 hours, and every hour on the evenings when South Asian and Gulf committees decide (19:07–23:07 in India). Each run follows these steps. A person may follow them too.
 
 ## 1. Is there work?
 
