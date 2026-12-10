@@ -358,12 +358,15 @@
   "07": {
    "tr-diyanet": {
     "start": "2026-12-10",
-    "status": "expected",
+    "status": "announced",
     "basis": "published table",
     "rule": "diyanet-table",
     "new_moon_utc": "2026-12-09T00:51Z",
-    "updated": "2026-12-09T06:18Z",
-    "source": "https://api.aladhan.com/v1/islamicCalendar/methods"
+    "updated": "2026-12-10T17:04Z",
+    "source": "https://api.aladhan.com/v1/islamicCalendar/methods",
+    "sources": [
+     "https://vakithesaplama.diyanet.gov.tr/dinigunler.php?yil=2026"
+    ]
    },
    "eu-ecfr": {
     "start": "2026-12-10",
@@ -375,27 +378,38 @@
    },
    "na-fcna-isna": {
     "start": "2026-12-10",
-    "status": "expected",
+    "status": "confirmed",
     "basis": "calculated",
     "rule": "global-5-8",
     "new_moon_utc": "2026-12-09T00:51Z",
-    "updated": "2026-12-09T06:18Z"
+    "updated": "2026-12-10T17:04Z",
+    "sources": [
+     "https://fiqhcouncil.org/calendar/"
+    ]
    },
    "id-muhammadiyah": {
     "start": "2026-12-10",
-    "status": "expected",
+    "status": "confirmed",
     "basis": "calculated",
     "rule": "global-5-8",
     "new_moon_utc": "2026-12-09T00:51Z",
-    "updated": "2026-12-09T06:18Z"
+    "updated": "2026-12-10T17:04Z",
+    "sources": [
+     "https://khgt.muhammadiyah.or.id/"
+    ]
    },
    "sa-supreme-court": {
     "start": "2026-12-10",
-    "status": "expected",
-    "basis": "calculated",
+    "status": "confirmed",
+    "basis": "sighted",
     "rule": "umm-al-qura",
     "new_moon_utc": "2026-12-09T00:51Z",
-    "updated": "2026-12-09T06:18Z"
+    "updated": "2026-12-10T17:04Z",
+    "sources": [
+     "https://www.alriyadh.com/2218716",
+     "https://www.khaleejtimes.com/world/gulf/saudi-arabia-rajab-start-december-10-mecca-tower-lights-up-ramadan-2-months"
+    ],
+    "note": "Sighting accepted on an evening when astronomers said the crescent could not be seen."
    },
    "sg-muis": {
     "start": "2026-12-11",
@@ -412,6 +426,95 @@
     "rule": "born-before-sunset-sydney",
     "new_moon_utc": "2026-12-09T00:51Z",
     "updated": "2026-12-09T06:18Z"
+   },
+   "eg-dar-al-ifta": {
+    "start": "2026-12-10",
+    "status": "confirmed",
+    "basis": "sighted",
+    "sources": [
+     "https://www.dar-alifta.org/ar",
+     "https://www.vetogate.com/5787822"
+    ],
+    "updated": "2026-12-10T17:04Z"
+   },
+   "om-main-committee": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "not_sighted_30_days",
+    "sources": [
+     "https://alroya.om/post/399749/",
+     "https://www.khaleejtimes.com/world/gulf/saudi-arabia-rajab-start-december-10-mecca-tower-lights-up-ramadan-2-months"
+    ],
+    "updated": "2026-12-10T17:04Z"
+   },
+   "ma-habous": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "not_sighted_30_days",
+    "sources": [
+     "https://www.habous.gov.ma/",
+     "https://www.akhbarona.com/national/437263.html"
+    ],
+    "updated": "2026-12-10T17:04Z"
+   },
+   "ng-sultan": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "not_sighted_30_days",
+    "sources": [
+     "https://tribuneonlineng.com/sultan-announces-friday-as-first-day-of-rajab-1448ah/",
+     "https://newtelegraphng.com/sultan-devlares-friday-december-11-first-day-of-rajab-1448ah/"
+    ],
+    "updated": "2026-12-10T17:04Z"
+   },
+   "na-chc": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "not_sighted_30_days",
+    "sources": [
+     "https://hilalcommittee.org/news/rajab-1448-ah"
+    ],
+    "updated": "2026-12-10T17:04Z"
+   },
+   "pk-central": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "sighted",
+    "sources": [
+     "https://www.app.com.pk/national/rajab-moon-sighted-first-rajab-on-friday/",
+     "https://tribune.com.pk/story/2644948/rajab-moon-sighted-first-day-to-fall-on-friday"
+    ],
+    "updated": "2026-12-10T17:04Z"
+   },
+   "bd-national": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "sighted",
+    "sources": [
+     "https://www.ekushey-tv.com/religion-life-news/1360873111111181981",
+     "https://www.dhakatribune.com/bangladesh/427234/rajab-begins-friday-shab-e-meraj-on-january-5"
+    ],
+    "updated": "2026-12-10T17:04Z"
+   },
+   "iq-sistani": {
+    "start": "2026-12-11",
+    "status": "announced",
+    "basis": "sighted",
+    "sources": [
+     "https://iraq.shafaqna.com/AR/680066/",
+     "https://kalimaiq.com/news/details/75496"
+    ],
+    "updated": "2026-12-10T17:04Z"
+   },
+   "in-hyderabad": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "sighted",
+    "sources": [
+     "https://www.etemaaddaily.com/specials-news/rajab-moon-sighted-1st-rajab-to-be-observed-on-december-11-2026:482",
+     "https://deccanfiles.com/archives/32742"
+    ],
+    "updated": "2026-12-10T17:04Z"
    }
   },
   "08": {
