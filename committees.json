@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "about": "Who decides when each Islamic month starts. 'short' is a name that fits one line. One entry per announcing body (not per country): one country can have several. 'suggest' lists the places whose users are offered this committee first (ISO 3166 country codes, and ISO 3166-2 region codes where a country is split). 'method' is 'sighting' (decided on the evening of the 29th) or 'calculation' (known in advance). 'announces' says which months the body was seen announcing in 2026. 'tz' and 'site' (lat, lon) say where and when its 29th evening falls.",
+  "about": "Who decides when each Islamic month starts. 'short' is a name that fits one line. One entry per announcing body (not per country): one country can have several. 'suggest' lists the places whose users are offered this committee first (ISO 3166 country codes, and ISO 3166-2 region codes where a country is split). 'method' is 'sighting' (decided on the evening of the 29th) or 'calculation' (known in advance). 'announces' says which months the body was seen announcing in 2026. 'tz' and 'site' (lat, lon) say where and when its 29th evening falls. 'search' (optional) gives phrases to search for, in the languages the body's announcement is reported in; {month} stands for the month's name.",
   "aliases": {
     "follow-saudi": "sa-supreme-court",
     "follow-turkey": "tr-diyanet",
@@ -26,9 +26,16 @@
         77.23
       ],
       "sources": [
+        "https://www.inquilab.com/",
+        "https://urdu.siasat.com/",
         "https://www.deccanherald.com/",
         "https://www.latestly.com/",
         "https://www.siasat.com/"
+      ],
+      "search": [
+        "مرکزی چاند کمیٹی لکھنؤ {month} کا چاند",
+        "امارت شرعیہ ہند رویت ہلال {month}",
+        "Jama Masjid Delhi {month} moon sighted India"
       ]
     },
     "in-hyderabad": {
@@ -50,8 +57,17 @@
         78.47
       ],
       "sources": [
+        "https://www.etemaaddaily.com/",
+        "https://deccanfiles.com/",
+        "https://urdu.siasat.com/",
+        "https://www.munsifdaily.com/",
         "https://www.siasat.com/",
         "https://telanganatoday.com/tag/markazi-ruet-e-hilal-committee"
+      ],
+      "search": [
+        "مرکزی رویت ہلال کمیٹی صدر مجلس علماء دکن",
+        "ماہِ {month} کا چاند نظر آگیا حیدرآباد",
+        "Ruet-e-Hilal Committee Majlis Ulama Deccan Hyderabad {month}"
       ]
     },
     "in-kerala": {
@@ -73,8 +89,15 @@
         75.72
       ],
       "sources": [
+        "https://suprabhaatham.com/",
+        "https://www.sirajlive.com/",
+        "https://www.mathrubhumi.com/",
         "https://www.onmanorama.com/",
         "https://keralakaumudi.com/en/"
+      ],
+      "search": [
+        "മാസപ്പിറവി കണ്ടു {month}",
+        "Kerala Qazi {month} moon sighted"
       ]
     },
     "in-tamilnadu": {
@@ -97,7 +120,12 @@
       ],
       "sources": [
         "https://www.dtnext.in/",
+        "https://www.thehindu.com/",
         "https://newstodaynet.com/"
+      ],
+      "search": [
+        "தலைமை காஜி பிறை {month}",
+        "Tamil Nadu Chief Kazi {month} moon sighted"
       ]
     },
     "in-kashmir": {
@@ -120,7 +148,12 @@
       ],
       "sources": [
         "https://www.greaterkashmir.com/",
+        "https://www.risingkashmir.com/",
         "https://kashmirobserver.net/"
+      ],
+      "search": [
+        "Grand Mufti Kashmir {month} moon sighted",
+        "کشمیر {month} کا چاند"
       ]
     },
     "pk-central": {

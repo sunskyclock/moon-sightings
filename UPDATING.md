@@ -1,6 +1,6 @@
 # How the data is updated
 
-A scheduled Claude task runs every 3 hours. Each run follows these steps. A person may follow them too.
+A scheduled Claude task runs every 3 hours, and every 30 minutes on the evenings when South Asian and Gulf committees decide (18:30–23:30 in India). Each run follows these steps. A person may follow them too.
 
 ## 1. Is there work?
 
@@ -20,7 +20,9 @@ Read its entry in `committees.json`: method, sources, time zone (`tz`).
 **Sighting committees:**
 - They decide on the evening of their own 29th, usually 1 to 3 hours after Maghrib in their time zone.
 - If that evening has not come yet where the committee is, skip it this run.
-- Search the body's own site first, then its state news agency, then major national newspapers (the `sources` list). Search in the local language too, for example:
+- **One committee at a time.** Never put several committees in one search: a combined search ("India … Hyderabad OR Kerala") finds only the biggest country's news and missed Hyderabad's announcement on 10 Dec 2026.
+- **Open every page in its `sources` list first** (home pages and tag pages), and look for the month's announcement there, before any web search. Regional papers are often missing from search engines.
+- Then search with each phrase in its `search` list (put the month's name in for `{month}`), then the body's own site, its state news agency and major national newspapers. Search in the local language too, for example:
   - Urdu: رویت ہلال
   - Arabic: رؤية الهلال، ثبوت رؤية هلال شهر …
   - Indonesian: sidang isbat
@@ -37,6 +39,10 @@ Read its entry in `committees.json`: method, sources, time zone (`tz`).
 ## 3. What counts
 
 - **Only an official decision by the body itself**, published on its own site, by a state news agency, or by **two independent major news outlets** quoting it.
+- **Local committees** (for example in India, which announce by WhatsApp and through local Urdu, Malayalam or Tamil papers, with no website of their own):
+  - one established regional newspaper that names the committee and gives its decision: `announced`;
+  - two different regional papers, or one of them and the next day's reports: `confirmed`.
+  - The paper must name the committee itself, not just "the moon was seen in the city". A forwarded WhatsApp message or screenshot is never a source.
 - **These are never enough on their own:**
   - observers' sighting reports;
   - social media posts by others;
@@ -62,7 +68,7 @@ In `data/<year>.json`, under `months` → the month (`"07"`) → the committee k
 
 - **`start`:** the first day of the month in the committee's own country, as `YYYY-MM-DD`.
 - **`status`:**
-  - `announced`: one official source;
+  - `announced`: one official source (for a local committee, one regional paper naming it);
   - `confirmed`: the body's own site, or two different sites.
 - **`basis`:** one of:
   - `sighted`;
