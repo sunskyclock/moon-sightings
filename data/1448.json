@@ -515,6 +515,35 @@
      "https://deccanfiles.com/archives/32742"
     ],
     "updated": "2026-12-10T17:04Z"
+   },
+   "in-kerala": {
+    "start": "2026-12-10",
+    "status": "announced",
+    "basis": "sighted",
+    "sources": [
+     "https://www.sirajlive.com/rajab-crescent-sighted-in-kerala-isra-and-miraj-to-be-observed-on-january-5.html"
+    ],
+    "updated": "2026-12-10T23:51Z",
+    "note": "Sighting accepted when the moon was about 12 hours old; a day ahead of the rest of India."
+   },
+   "in-kashmir": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "sighted",
+    "sources": [
+     "https://www.greaterkashmir.com/kashmir/rajab-crescent-sighted-grand-mufti-greets-ummah-12896979",
+     "https://gadyalkashmir.com/2026/12/10/rajab-crescent-sighted-in-j-holy-month-to-begin-from-friday/"
+    ],
+    "updated": "2026-12-10T23:51Z"
+   },
+   "za-mjc-jamiatul": {
+    "start": "2026-12-11",
+    "status": "announced",
+    "basis": "not_sighted_30_days",
+    "sources": [
+     "https://jamiatsa.org/blog/moonsighting-results-start-of-rajab-1448"
+    ],
+    "updated": "2026-12-10T23:51Z"
    }
   },
   "08": {
