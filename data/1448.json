@@ -548,6 +548,17 @@
      "https://jamiatsa.org/blog/moonsighting-results-start-of-rajab-1448"
     ],
     "updated": "2026-12-10T23:51Z"
+   },
+   "my-rulers-seal": {
+    "start": "2026-12-11",
+    "status": "confirmed",
+    "basis": "published table",
+    "sources": [
+     "https://www.e-solat.gov.my/portalassets/files/Takwim%20Hijri%20Miladi%202026.pdf",
+     "https://www.muftiwp.gov.my/images/falak/takwim/tarikh_penting/TARIKH_PENTING_DALAM_ISLAM_2027.pdf"
+    ],
+    "updated": "2026-12-11T15:32Z",
+    "note": "From JAKIM's own 2026 calendar; the Keeper of the Rulers' Seal does not declare Rajab."
    }
   },
   "08": {
