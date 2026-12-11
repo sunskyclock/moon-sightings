@@ -413,11 +413,15 @@
    },
    "sg-muis": {
     "start": "2026-12-11",
-    "status": "expected",
+    "status": "confirmed",
     "basis": "calculated",
     "rule": "mabims-singapore",
     "new_moon_utc": "2026-12-09T00:51Z",
-    "updated": "2026-12-09T06:18Z"
+    "updated": "2026-12-11T10:15Z",
+    "sources": [
+     "https://www.muis.gov.sg/Media/Islamic-Calendar",
+     "https://isomer-user-content.by.gov.sg/48/6f89c0a6-757b-4c4e-ab89-d451aa6405db/Key%20Islamic%20dates%202026.pdf"
+    ]
    },
    "au-anic": {
     "start": "2026-12-10",
