@@ -30,12 +30,18 @@
         "https://urdu.siasat.com/",
         "https://www.deccanherald.com/",
         "https://www.latestly.com/",
-        "https://www.siasat.com/"
+        "https://www.siasat.com/",
+        "https://www.roznamasahara.com/",
+        "https://www.qaumiawaz.com/",
+        "https://www.etvbharat.com/urdu/national"
       ],
       "search": [
         "مرکزی چاند کمیٹی لکھنؤ {month} کا چاند",
         "امارت شرعیہ ہند رویت ہلال {month}",
-        "Jama Masjid Delhi {month} moon sighted India"
+        "Jama Masjid Delhi {month} moon sighted India",
+        "جمعیۃ علماء ہند امارت شرعیہ ہند {month} کے چاند کا اعلان",
+        "{month} का चांद दिखा दिल्ली इमारत-ए-शरिया हिंद",
+        "Markazi Chand Committee Lucknow Khalid Rasheed Firangi Mahali {month} chand"
       ]
     },
     "in-hyderabad": {
@@ -121,11 +127,16 @@
       "sources": [
         "https://www.dtnext.in/",
         "https://www.thehindu.com/",
-        "https://newstodaynet.com/"
+        "https://newstodaynet.com/",
+        "https://www.dinamani.com/",
+        "https://www.dailythanthi.com/",
+        "https://www.dinamalar.com/"
       ],
       "search": [
         "தலைமை காஜி பிறை {month}",
-        "Tamil Nadu Chief Kazi {month} moon sighted"
+        "Tamil Nadu Chief Kazi {month} moon sighted",
+        "{month} பிறை தென்பட்டது தலைமை காஜி அறிவிப்பு",
+        "Chief Kazi Salahuddin Mohammed Ayub {month} crescent"
       ]
     },
     "in-kashmir": {
