@@ -570,6 +570,38 @@
     ],
     "updated": "2026-12-11T21:50Z",
     "note": "Taken from two Iranian outlets' reports of the office's statement; the office's own page could not be opened."
+   },
+   "uk-icouk": {
+    "start": "2026-12-12",
+    "status": "confirmed",
+    "basis": "sighted",
+    "sources": [
+     "https://www.moonsighting.org.uk/moon/sighting-reports/report-1448-07.html",
+     "https://moonsighting.org.uk/"
+    ],
+    "updated": "2026-12-12T00:27Z",
+    "note": "Two days after the calculated European date; the UK crescent was first seen on 11 December."
+   },
+   "lk-national": {
+    "start": "2026-12-11",
+    "status": "announced",
+    "basis": "sighted",
+    "sources": [
+     "https://colombotimes.net/rajab-crescent-sighted-colombo-grand-mosque-declares-friday-11-december-as-the-first-day-of-rajab/"
+    ],
+    "updated": "2026-12-12T00:27Z",
+    "note": "From one Colombo news site naming the Colombo Grand Mosque committee; no second outlet or ACJU page was found."
+   },
+   "id-kemenag": {
+    "start": "2026-12-10",
+    "status": "confirmed",
+    "basis": "published table",
+    "sources": [
+     "https://aceh.kemenag.go.id/storage/berita_informasi/01K7GE96M0ZVRJ62Z520RMYG1B.pdf",
+     "https://cnnindonesia.com/edukasi/20261208140911-561-1436315/kapan-1-rajab-2026-1448-h-ini-tanggalnya"
+    ],
+    "updated": "2026-12-12T00:27Z",
+    "note": "From the ministry's own 2026 Hijri calendar; it holds no isbat session for Rajab."
    }
   },
   "08": {
