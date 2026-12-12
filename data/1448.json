@@ -602,6 +602,16 @@
     ],
     "updated": "2026-12-12T00:27Z",
     "note": "From the ministry's own 2026 Hijri calendar; it holds no isbat session for Rajab."
+   },
+   "nz-fianz": {
+    "start": "2026-12-11",
+    "status": "announced",
+    "basis": "sighted",
+    "sources": [
+     "https://web-production-b649e.up.railway.app/ui/tracker.html"
+    ],
+    "updated": "2026-12-12T09:25Z",
+    "note": "From the month tracker linked in FIANZ's own site menu; no separate FIANZ statement was found."
    }
   },
   "08": {
